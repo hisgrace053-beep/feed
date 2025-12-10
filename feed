@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Egg Image</title>
+</head>
+<body>
+  <h2>Egg Image Test</h2>
+  <img src="https://images.unsplash.com/photo-1580927752452-89d143401e07?auto=format&fit=crop&w=800&q=60" alt="Eggs" style="width:200px;height:auto;">
+  <p>If you see the egg above, image loading works — we can restore full site.</p>
+</body>
+</html>
